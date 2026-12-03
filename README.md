@@ -1,2 +1,2 @@
-# EBMS-AI-Class-Master-Repo
-The master navigation repo to all the EBMS AI &amp; Robotics Class Guide repos.
+# EBMS AI Class Master Repo
+The master repo and wiki for EBMS AI &amp; Robotics.
